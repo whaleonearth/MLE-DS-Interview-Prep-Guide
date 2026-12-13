@@ -91,7 +91,7 @@ This evidence-based preparation timeline delivers:
 
 ### Machine Learning
 - [Machine Learning Glossary](https://ml-cheatsheet.readthedocs.io/en/latest/)
-- [ML Interview Questions with Code](https://www.educatum.com/ai-ml-interview-questions-classic)
+- [ML Interview Questions with Code](https://www.educatum.com/interview-questions/machine-learning/)
 - [MLE Flashcard](https://github.com/b7leung/MLE-Flashcards)
 ### Data science
 - [Probability Cheatsheets](https://github.com/wzchen/probability_cheatsheet)
@@ -104,7 +104,7 @@ This evidence-based preparation timeline delivers:
   * [Causal Inference Paper](https://github.com/matthewvowels1/Awesome-Causal-Inference)
   * [Causal Inference 101 Video](https://www.youtube.com/watch?v=Od6oAz1Op2k&list=PLTl9hO2Oobd-fjdLwLiIm5jbAkTv2bBPE)
 ### LLM/genAI
-- [LLM Interview Questions](https://www.educatum.com/llm-and-genai-advanced-interview-questions)
+- [LLM Interview Questions](https://www.educatum.com/interview-questions/llm-genai/)
 - [Hands-On Large Language Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models)
 - [AI Flashcard](https://aiflashcards.com/)
 #### Transformer
@@ -117,10 +117,12 @@ This evidence-based preparation timeline delivers:
 ### AI Agent
 - [Prompt Engineering Interview Questions](https://github.com/snwfdhmp/awesome-gpt-prompt-engineering)
 - [LLM RAG Interview Questions](https://github.com/jxzhangjhu/Awesome-LLM-RAG?tab=readme-ov-file)
+- [OpenAI API & AI Engineering Interview Questions](https://www.educatum.com/interview-questions/openai-api/)
+- [Top AI Companies Interview Questions (OpenAI, Anthropic, DeepMind)](https://www.educatum.com/interview-questions/top-ai-companies/)
 - [Awesome genAI guide](https://github.com/aishwaryanr/awesome-generative-ai-guide)
 ### Awesome GenAI Review, If you have more time ...
-- [AI/ML 30 Day Playbook](https://www.educatum.com/the-ai-ml-interview-playbook?p=1b355925845b81379a77e36b9875a226&pm=s)
-- [GenAI 5 Week by Hand](https://www.educatum.com/genai-by-hand-llm-study-plan)
+- [AI/ML 30 Day Playbook](https://www.educatum.com/learn/ai-ml-interview-prep-playbook/)
+- [GenAI 5 Week by Hand](https://www.educatum.com/learn/genai-by-hand/)
 ### Fast Paper Summary Tool
 - [NotebookLM](https://notebooklm.google/) - Google's AI-powered notebook that summarizes and organizes research papers
 - [Zotero + AI plugins](https://www.zotero.org/) - Reference manager with AI plugins for summarizing and annotating papers
